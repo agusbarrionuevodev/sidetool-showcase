@@ -1,0 +1,57 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+
+        {
+            "name": "pinapp (iOS Simulator)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "09E40BCA-3DAB-4873-959D-A8C95BD5CC96"
+        },
+        {
+            "name": "pinapp (iOS - Auto Select)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "ios"
+        },
+        {
+            "name": "pinapp (Android Emulator)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "emulator-5554"
+        },
+        {
+            "name": "pinapp (Android - Auto Select)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "android"
+        },
+        {
+            "name": "pinapp (Chrome)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "chrome"
+        },
+        {
+            "name": "pinapp (Auto Select Device)",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "pinapp (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "pinapp (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
